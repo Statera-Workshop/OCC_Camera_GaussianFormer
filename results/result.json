@@ -1,0 +1,17 @@
+{
+ "name": "cam4_gaussianformer",
+ "group": "P4_CAMBEV",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, above the constant map",
+ "metric": "val IoU, occupied cells (0.8 x 0.8 x 0.5 m)",
+ "value": 0.4255,
+ "chance": 0.2436,
+ "first10_loss": 1.14967,
+ "last10_loss": 0.58757,
+ "gpu_h": 0.034,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-29 19:37",
+ "notes": "GaussianFormer (Huang et al. 2024): 3D Gaussians as queries, refined by image sampling and neighbour interaction, splatted into the voxel grid. Workshop: 2048 Gaussians; with the image of another frame 0.1681; 10000 steps, batch 8; peak VRAM 1.4 GiB; seed 777"
+}
